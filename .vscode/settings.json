@@ -1,20 +1,22 @@
 {
-    "editor.autoClosingBrackets": "beforeWhitespace",
-    "editor.autoClosingComments": "always",
-    "editor.bracketPairColorization.enabled": true,
-    "editor.codeActionsOnSave": {
-      "addMissingImports": "always",
-      "source.fixAll.oxc": "always",
-      "source.organizeImports": "always"
-    },
-    "editor.formatOnSave": true,
-    "editor.linkedEditing": true,
-    "editor.wordWrap": "wordWrapColumn",
-    "files.autoSave": "onFocusChange",
-    "oxc.typeAware": true,
-    "typescript.inlayHints.parameterNames.enabled": "none",
-    "typescript.inlayHints.variableTypes.enabled": false,
-    "typescript.updateImportsOnFileMove.enabled": "always",
-    "typescript.validate.enable": true,
-    "typescript.tsdk": "node_modules/typescript/lib"
-  }
+  "editor.autoClosingBrackets": "beforeWhitespace",
+  "editor.autoClosingComments": "always",
+  "editor.bracketPairColorization.enabled": true,
+  "editor.codeActionsOnSave": {
+    "addMissingImports": "always",
+    "source.fixAll.oxc": "always",
+    "source.organizeImports": "always"
+  },
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.formatOnSave": true,
+  "editor.linkedEditing": true,
+  "editor.wordWrap": "wordWrapColumn",
+  "files.autoSave": "onFocusChange",
+  "oxc.typeAware": true,
+  "typescript.inlayHints.parameterNames.enabled": "none",
+  "typescript.inlayHints.variableTypes.enabled": false,
+  "typescript.updateImportsOnFileMove.enabled": "always",
+  "typescript.validate.enable": true,
+  "typescript.tsdk": "node_modules/typescript/lib",
+  "cSpell.words": ["tavily", "tvly"]
+}
